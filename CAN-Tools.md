@@ -1,8 +1,9 @@
 # CAN Tools
 
-## **candump** - Viewing `CAN` Packets
+## `candump` - Viewing `CAN` Packets
 
 Assuming the device is recognized as `can0`: 
+
 ```bash
 candump can0 
        can0  701   [1]  00 
@@ -18,7 +19,7 @@ candump can0
        can0  381   [6]  00 00 00 00 00 00
 ```
 
-## **cansend** - Sending data over `CAN`
+## `cansend` - Sending data over `CAN`
 
 ```bash
 cansend - send CAN-frames via CAN_RAW sockets. 
@@ -42,7 +43,7 @@ cansend - send CAN-frames via CAN_RAW sockets.
         123#R for remote transmission request. 
 ```
 
-## **cansniffer** - `CAN` Content visualizer
+## `cansniffer` - `CAN` Content visualizer
 
 ```bash
 cansniffer 
@@ -107,7 +108,7 @@ cansniffer
     which is quite easy when the filter is 000 resp. 00000000 for EFF.
 ```
 
-## **can_viewer** - `CAN` viewer terminal application
+## `can_viewer` - `CAN` viewer terminal application
 
 ```bash
 can_viewer 
